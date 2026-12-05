@@ -80,4 +80,3 @@ React.js | Node.js | Express.js | Socket.IO | WebRTC | MongoDB
 
 ## Project Background
 
-This project was originally obtained as part of an Apna College learning course. It has undergone initial
